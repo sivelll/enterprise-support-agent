@@ -1,0 +1,16 @@
+{
+  "mode": "offline_simulation",
+  "status": "draft",
+  "reply": "Use the approved account recovery portal. Never request passwords or one-time codes. Escalate if recovery fails.",
+  "sources": [
+    "account_access"
+  ],
+  "review_required": true,
+  "tool_results": [
+    {
+      "topic": "account_access",
+      "policy": "Use the approved account recovery portal. Never request passwords or one-time codes. Escalate if recovery fails."
+    }
+  ],
+  "steps": 2
+}
