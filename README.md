@@ -1,6 +1,6 @@
 # Enterprise Support Agent
 
-A small AI-assisted portfolio demonstration of tool-using customer support agents. It uses fictional policies and synthetic tickets. It is independent of any production or private project.
+A small AI-assisted portfolio demonstration of tool-using customer support agents. It uses fictional policies and synthetic tickets.
 
 ## Quick start
 
@@ -47,8 +47,8 @@ Source ID checks establish that a referenced policy was retrieved, not that a dr
 
 ## 中文簡介
 
-以虛構客服工單展示 Agent 工具呼叫、結構化輸出、來源檢查、有限重試與人工審核。預設為零外部依賴的離線模擬；可選擇連線既有本機模型。此為 AI 輔助製作的求職展示範例，並非私人系統的公開版，也不代表個人已獨立完成所有實作。
+以虛構客服工單展示 Agent 工具呼叫、結構化輸出、來源檢查、有限重試與人工審核。預設為零外部依賴的離線模擬；可選擇連線既有本機模型。此為 AI 輔助製作的求職展示範例，不代表個人已獨立完成所有實作。
 
 ## Rights and use
 
-This repository is a recruitment portfolio demonstration, not an open-source release. No additional license is granted beyond applicable law and GitHub’s Terms of Service. Use of this material is subject to any applicable rights. No private or production source code is included.
+This repository is a recruitment portfolio demonstration, not an open-source release. No additional license is granted beyond applicable law and GitHub’s Terms of Service. Use of this material is subject to any applicable rights.
