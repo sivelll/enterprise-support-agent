@@ -1,6 +1,6 @@
 # Enterprise Support Agent
 
-A small AI-assisted portfolio demonstration of tool-using customer support agents. It uses fictional policies and synthetic tickets.
+An AI-generated learning example of a tool-using customer support agent. The code and recorded tests were produced by AI, not personally implemented or executed by the account owner. This repository is not evidence of the owner's hands-on Agent development experience. It uses fictional policies and synthetic tickets.
 
 ## Quick start
 
@@ -33,13 +33,13 @@ flowchart TD
     C -->|Invalid or limit exceeded| G[Stop with error]
 ```
 
-The model can request a policy lookup, propose a draft with cited policy IDs, or request human review. A four-step cap and one timeout retry prevent unbounded execution. The agent exposes no email sending, account mutation, filesystem-reading tool or arbitrary command execution. Evidence is kept outside the model's mutable input. Drafts always require human review.
+The model can request a policy lookup, propose a draft with cited policy IDs, or request human review. A four-step cap and at most one timeout retry per step bound the number of model calls. The agent exposes no email sending, account mutation, filesystem-reading tool or arbitrary command execution. Evidence is kept outside the model's mutable input. Drafts carry a review-required flag; the demo does not implement a human approval workflow.
 
 ## Verification
 
 - Eleven unit tests cover successful draft and escalation, tool and argument restrictions, unread citations, bounded execution, transient and persistent timeouts, evidence mutation and raw-ticket omission in the deterministic demo.
 - `evidence/test-results.txt` is the actual test run output; `evidence/demo-*.json` are actual offline CLI outputs.
-- These are authoring-session tests, not independent QA or a production certification.
+- These are AI-executed offline tests, not personal hands-on testing, independent QA or production certification.
 
 ## Limitations
 
@@ -47,7 +47,7 @@ Source ID checks establish that a referenced policy was retrieved, not that a dr
 
 ## 中文簡介
 
-以虛構客服工單展示 Agent 工具呼叫、結構化輸出、來源檢查、有限重試與人工審核。預設為零外部依賴的離線模擬；可選擇連線既有本機模型。此為 AI 輔助製作的求職展示範例，不代表個人已獨立完成所有實作。
+由 AI 生成的客服 Agent 學習展示範例，使用虛構資料及離線模擬。展示工具呼叫、來源檢查、有限重試及人工審核標記。AI 執行的 11 項離線測試有通過紀錄；真實 LLM 尚未實機驗證。非帳號持有人獨立開發或親自實作成果。
 
 ## Rights and use
 
